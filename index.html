@@ -30,7 +30,7 @@
           <link rel="icon" href="assets/images/favicon.png">
         
       
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-materialx-10.2.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-materialx-10.2.3">
     
     
       
@@ -38,7 +38,7 @@
       
     
     
-      <link rel="stylesheet" href="assets/stylesheets/main.d7aee198.min.css">
+      <link rel="stylesheet" href="assets/stylesheets/main.de7f2082.min.css">
       
         
         <link rel="stylesheet" href="assets/stylesheets/palette.a45159b5.min.css">
@@ -65,17 +65,17 @@
     
       <link rel="stylesheet" href="assets/document_dates/fonts/material-icons.css">
     
+      <link rel="stylesheet" href="assets/document_dates/tippy/tippy.css">
+    
+      <link rel="stylesheet" href="assets/document_dates/tippy/scale.css">
+    
       <link rel="stylesheet" href="assets/document_dates/tippy/shift-away.css">
     
-      <link rel="stylesheet" href="assets/document_dates/tippy/tippy.css">
+      <link rel="stylesheet" href="assets/document_dates/tippy/light.css">
     
       <link rel="stylesheet" href="assets/document_dates/tippy/material.css">
     
       <link rel="stylesheet" href="assets/document_dates/tippy/backdrop.css">
-    
-      <link rel="stylesheet" href="assets/document_dates/tippy/scale.css">
-    
-      <link rel="stylesheet" href="assets/document_dates/tippy/light.css">
     
       <link rel="stylesheet" href="assets/document_dates/core/core.css">
     
@@ -2456,12 +2456,24 @@ All Flipper artwork is attributed to Flipper Devices unless otherwise stated. <a
         --summary-lines-detail: 6;
      ">
     <div class="article-card">
+        <a class="card-header" href="/hidiclass/" target="_blank">
+            <div class="card-title">HID iClass</div>
+            <time class="dd-timeago card-date" datetime="2026-12-04T01:13:52+00:00">2026-12-04</time>
+        </a>
+        <div class="card-body">
+            <div class="card-summary">This is a guide to reading &amp; writing to HID iClass cards with your Flipper Zero.   Download Apps  - PicoPass App: - Use this application to read iClass cards, and preform NR-MAC attacks for iClass SE  - Seader App: - Use this application to read iClass SE and SEOS if you have a HID SAM or a SAMAdams   Which card type do I have?  Use the chart below to determine which card type you have.  Card Types  - Card 1: Legacy iClass (note the lack SE or SR after the numbers)  - Card 2: iClass SE (note the SE after the numbers)  - Card 3: iClass SE - Crescendo (note the SE after the numbers and the Crecendo before iClass)</div>
+        </div>
+        <div class="card-footer">
+            <span class="read-time"><span class="read-time-icon material-icons">hourglass_top</span>4 min read</span>
+        </div>
+    </div>
+    <div class="article-card">
         <a class="card-header" href="/wifi-devboard/" target="_blank">
             <div class="card-title">Wi-Fi Devboard</div>
             <time class="dd-timeago card-date" datetime="2026-10-01T05:57:04+00:00">2026-10-01</time>
         </a>
         <div class="card-body">
-            <div class="card-summary">The official Wi-Fi development board sold by Flipper Devices is at it's core an ESP32-S2, which can be technically be flashed with any firmware that supports the ESP32. While the board does support 2.4 GHz Wi-Fi, the S2 model does not support Bluetooth. Additionally, the official board only supports 2.4 GHz Wi-Fi and does NOT support 5 GHz Wi-Fi.   Official Purpose Of The Wi-Fi Development Board  The official Wi-Fi development board sold by Flipper Devices is geared primarily for debugging firmware and application for the Flipper Zero. Due to this, it arrives pre-flashed with the BlackMagic firmware to enable both wired and wireless debugging.  Documentation for how to begin debugging with the board can be found in the official flipper zero documentation.   Community Uses For The Board  If one does not desire to do development with the board or wants to try a different use for the board, it is possible to flash the Wi-Fi board with alternate firmware to try new functions.  The following is a partial list of a few popular community firmware that one may use for the board that also have companion apps for the Flipper Zero:  - Marauder, an offensive security testing platform for ESP32 based devices, featuring both Wi-Fi tools and Bluetooth tools for hardware supporting bluetooth.  - FlipperHTTP, a multi-purpose firmware that uses HTTP requests to retrieve information from websites, download applications from the catalog, connect with users on social media platforms, and extract data from APIs.  - GhostESP, a firmware that provides tools to perform comprehensive Wi-Fi and Bluetooth Low Energy (BLE) analysis, execute targeted wireless tests, and explore dynamic wireless environments.</div>
+            <div class="card-summary">The official Wi-Fi development board sold by Flipper Devices is at it&#39;s core an ESP32-S2, which can be technically be flashed with any firmware that supports the ESP32. While the board does support 2.4 GHz Wi-Fi, the S2 model does not support Bluetooth. Additionally, the official board only supports 2.4 GHz Wi-Fi and does NOT support 5 GHz Wi-Fi.   Official Purpose Of The Wi-Fi Development Board  The official Wi-Fi development board sold by Flipper Devices is geared primarily for debugging firmware and application for the Flipper Zero. Due to this, it arrives pre-flashed with the BlackMagic firmware to enable both wired and wireless debugging.  Documentation for how to begin debugging with the board can be found in the official flipper zero documentation.   Community Uses For The Board  If one does not desire to do development with the board or wants to try a different use for the board, it is possible to flash the Wi-Fi board with alternate firmware to try new functions.  The following is a partial list of a few popular community firmware that one may use for the board that also have companion apps for the Flipper Zero:  - Marauder, an offensive security testing platform for ESP32 based devices, featuring both Wi-Fi tools and Bluetooth tools for hardware supporting bluetooth.  - FlipperHTTP, a multi-purpose firmware that uses HTTP requests to retrieve information from websites, download applications from the catalog, connect with users on social media platforms, and extract data from APIs.  - GhostESP, a firmware that provides tools to perform comprehensive Wi-Fi and Bluetooth Low Energy (BLE) analysis, execute targeted wireless tests, and explore dynamic wireless environments.</div>
         </div>
         <div class="card-footer">
             <span class="read-time"><span class="read-time-icon material-icons">hourglass_top</span>2 min read</span>
@@ -2497,22 +2509,10 @@ All Flipper artwork is attributed to Flipper Devices unless otherwise stated. <a
             <time class="dd-timeago card-date" datetime="2026-08-28T13:20:13+00:00">2026-08-28</time>
         </a>
         <div class="card-body">
-            <div class="card-summary">Flipper Zero development is done via two primary tools:  - FBT: This tool is the complete build tool, and it included when doing a full clone of the flipper zero firmware repository. This tool allows for the building of any component (firmware, app, or animation) for the Flipper Zero.  - UFBT: Considered the 'lite' version of FBT, this tool is focused on external app building only.  Both of these tool currently provide a command in their respective documentation to get a Visual Studio Code environment up and running.   Development Documentation  The official documentation for development can be found here.  App development resources can also be found here within the same site.  Work is ongoing to continue to add more information to the official development docs, and the source code is still currently the best way to study how things work.  As linked in the official development docs, a few sample applications can be found here.   Useful Links</div>
+            <div class="card-summary">Flipper Zero development is done via two primary tools:  - FBT: This tool is the complete build tool, and it included when doing a full clone of the flipper zero firmware repository. This tool allows for the building of any component (firmware, app, or animation) for the Flipper Zero.  - UFBT: Considered the &#39;lite&#39; version of FBT, this tool is focused on external app building only.  Both of these tool currently provide a command in their respective documentation to get a Visual Studio Code environment up and running.   Development Documentation  The official documentation for development can be found here.  App development resources can also be found here within the same site.  Work is ongoing to continue to add more information to the official development docs, and the source code is still currently the best way to study how things work.  As linked in the official development docs, a few sample applications can be found here.   Useful Links</div>
         </div>
         <div class="card-footer">
             <span class="read-time"><span class="read-time-icon material-icons">hourglass_top</span>2 min read</span>
-        </div>
-    </div>
-    <div class="article-card">
-        <a class="card-header" href="/tutorials/beginner_guide_fw/guide/" target="_blank">
-            <div class="card-title">Basics of Building Firmware & Apps</div>
-            <time class="dd-timeago card-date" datetime="2026-08-28T13:20:13+00:00">2026-08-28</time>
-        </a>
-        <div class="card-body">
-            <div class="card-summary">This guide aims to introduce one to building and installing a release version of the firmware, as well as how to build one application from source using the Flipper Build Tool.   Prerequisites  This guide assumes you have the following:  - Knowledge of how to navigate files and folders using cd in the command line  - A working install of Git  - About 2 gigabytes of free space  - Access to the Flipper Zero Firmware github page   Building Your First Firmware  1. Create a folder on your PC where you will store the firmware  - Ideally the path to this folder should have no spaces in the name to avoid any issues (I.E. C:\Users\yourname\Desktop\myfirmware\)</div>
-        </div>
-        <div class="card-footer">
-            <span class="read-time"><span class="read-time-icon material-icons">hourglass_top</span>5 min read</span>
         </div>
     </div>
 </div>
@@ -2603,11 +2603,13 @@ All Flipper artwork is attributed to Flipper Devices unless otherwise stated. <a
       <script id="__config" type="application/json">{"annotate": null, "base": ".", "code": null, "features": [], "search": {"options": {"baseUrl": ".", "bundleUrl": "search/", "highlight": false, "searchOptions": {}}, "provider": "pagefind"}, "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "code.collapse": "Collapse", "code.download": "Download", "code.expand": "Expand remaining # lines", "code.select": "Toggle line selection", "search.offline": "Switch to Lunr for offline search", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="assets/javascripts/bundle.44453a05.min.js"></script>
+      <script src="assets/javascripts/bundle.50eacf89.min.js"></script>
       
         <script src="assets/document_dates/tippy/popper.min.js"></script>
       
         <script src="assets/document_dates/tippy/tippy.umd.min.js"></script>
+      
+        <script src="assets/document_dates/core/avatar.js"></script>
       
         <script src="assets/document_dates/core/md5.min.js"></script>
       

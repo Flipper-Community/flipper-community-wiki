@@ -32,7 +32,7 @@
           <link rel="icon" href="../assets/images/favicon.png">
         
       
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-materialx-10.2.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-materialx-10.2.3">
     
     
       
@@ -40,7 +40,7 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.d7aee198.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.de7f2082.min.css">
       
         
         <link rel="stylesheet" href="../assets/stylesheets/palette.a45159b5.min.css">
@@ -67,17 +67,17 @@
     
       <link rel="stylesheet" href="../assets/document_dates/fonts/material-icons.css">
     
+      <link rel="stylesheet" href="../assets/document_dates/tippy/tippy.css">
+    
+      <link rel="stylesheet" href="../assets/document_dates/tippy/scale.css">
+    
       <link rel="stylesheet" href="../assets/document_dates/tippy/shift-away.css">
     
-      <link rel="stylesheet" href="../assets/document_dates/tippy/tippy.css">
+      <link rel="stylesheet" href="../assets/document_dates/tippy/light.css">
     
       <link rel="stylesheet" href="../assets/document_dates/tippy/material.css">
     
       <link rel="stylesheet" href="../assets/document_dates/tippy/backdrop.css">
-    
-      <link rel="stylesheet" href="../assets/document_dates/tippy/scale.css">
-    
-      <link rel="stylesheet" href="../assets/document_dates/tippy/light.css">
     
       <link rel="stylesheet" href="../assets/document_dates/core/core.css">
     
@@ -2272,7 +2272,7 @@
 
 
 <h1 id="hid-iclass-guide">HID iClass Guide<a class="headerlink" href="#hid-iclass-guide" title="Permanent link">&para;</a></h1>
-<div class='document-dates-plugin-wrapper document-dates-top'><div class='document-dates-plugin' locale=''><div class='dd-left'><span class='dd-item' data-tippy-content data-tippy-raw='2026-03-08'><span class='material-icons' data-icon='doc_created'></span><time datetime='2026-03-08T03:40:01+00:00'>2026-03-08</time></span><span class='dd-item' data-tippy-content data-tippy-raw='2026-03-19'><span class='material-icons' data-icon='doc_updated'></span><time datetime='2026-03-19T00:49:09+00:00'>2026-03-19</time></span></div></div></div>
+<div class='document-dates-plugin-wrapper document-dates-top'><div class='document-dates-plugin' locale=''><div class='dd-left'><span class='dd-item' data-tippy-content data-tippy-raw='2026-03-08'><span class='material-icons' data-icon='doc_created'></span><time datetime='2026-03-08T03:40:01+00:00'>2026-03-08</time></span><span class='dd-item' data-tippy-content data-tippy-raw='2026-12-04'><span class='material-icons' data-icon='doc_updated'></span><time datetime='2026-12-04T01:13:52+00:00'>2026-12-04</time></span></div></div></div>
 <p>This is a guide to <strong>reading &amp; writing to HID iClass cards</strong> with your Flipper Zero.</p>
 <h2 id="download-apps">Download Apps<a class="headerlink" href="#download-apps" title="Permanent link">&para;</a></h2>
 <ul>
@@ -2335,6 +2335,7 @@
 <li>Some readers support multiple technologies, so the important data in iClass SE/SEOS cards can be put into a different format/protocol, but treated the same by the reader. A key part of this is determining if the reader has the target technology you want enabled.<ul>
 <li>iClass SE/Seos -&gt; iClass (legacy): Check out this <a href="https://github.com/RfidResearchGroup/proxmark3/blob/master/doc/hid_downgrade.md#verfiy-reader-has-iclass-legacy-enabled">information</a> for how to determine if this might work on GitHub.</li>
 <li>iClass (legacy) -&gt; LF RFID (t5577): Test if the reader has 125khz enabled with <a href="https://lab.flipper.net/apps/nfc_rfid_detector">RFID detector</a> and use <a href="https://lab.flipper.net/apps/picopass">picopass</a> to "Save as lfrfid".</li>
+<li>You can now <strong>inspect readers</strong> with the Seos Compatible application to see enabled credentials. You can install the app <a href="https://lab.flipper.net/apps/seos">here</a>. Once fully installed, you can navigate to the <strong><em>Inspect</em></strong> button on the main menu and tap the Flipper on the reader. It will then display the enabled credential types on the reader.</li>
 </ul>
 </li>
 </ul>
@@ -2342,7 +2343,7 @@
 <ul>
 <li>To write to iClass cards, you must have the following:<ul>
 <li>A iClass card of the same type to write to with standard keys/Elite keys the Flipper has saved</li>
-<li><em>Disclaimer: You </em><em>CANNOT</em><em> write to iClass SE cards</em></li>
+<li><em>Disclaimer: You <strong>CANNOT</strong> write to iClass SE cards</em></li>
 <li>PicoPass will <em>only</em> work with genuine iClass cards, and not Mifare Classic or any other 13.56 mHz cards. They <strong>must</strong> be iClass.</li>
 </ul>
 </li>
@@ -2438,11 +2439,13 @@
       <script id="__config" type="application/json">{"annotate": null, "base": "..", "code": null, "features": [], "search": {"options": {"baseUrl": "..", "bundleUrl": "../search/", "highlight": false, "searchOptions": {}}, "provider": "pagefind"}, "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "code.collapse": "Collapse", "code.download": "Download", "code.expand": "Expand remaining # lines", "code.select": "Toggle line selection", "search.offline": "Switch to Lunr for offline search", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.44453a05.min.js"></script>
+      <script src="../assets/javascripts/bundle.50eacf89.min.js"></script>
       
         <script src="../assets/document_dates/tippy/popper.min.js"></script>
       
         <script src="../assets/document_dates/tippy/tippy.umd.min.js"></script>
+      
+        <script src="../assets/document_dates/core/avatar.js"></script>
       
         <script src="../assets/document_dates/core/md5.min.js"></script>
       
