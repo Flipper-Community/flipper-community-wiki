@@ -56,6 +56,8 @@ Depending on your card type (either iClass SE or SEOS), you might be able to pre
  - Some readers support multiple technologies, so the important data in iClass SE/SEOS cards can be put into a different format/protocol, but treated the same by the reader. A key part of this is determining if the reader has the target technology you want enabled.
     - iClass SE/Seos -> iClass (legacy): Check out this [information](<https://github.com/RfidResearchGroup/proxmark3/blob/master/doc/hid_downgrade.md#verfiy-reader-has-iclass-legacy-enabled>) for how to determine if this might work on GitHub.
     - iClass (legacy) -> LF RFID (t5577): Test if the reader has 125khz enabled with [RFID detector](<https://lab.flipper.net/apps/nfc_rfid_detector>) and use [picopass](<https://lab.flipper.net/apps/picopass>) to "Save as lfrfid".
+    - You can now **inspect readers** with the Seos Compatible application to see enabled credentials. You can install the app [here](https://lab.flipper.net/apps/seos). Once fully installed, you can navigate to the ***Inspect*** button on the main menu and tap the Flipper on the reader. It will then display the enabled credential types on the reader.
+
 
 ## Writing
 
